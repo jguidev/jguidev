@@ -1,10 +1,17 @@
-## 🧠 About me
+## 🧠 About Me
 
-Software Engineering student focused on programming fundamentals.
+🎓 Software Engineering student focused on Full Stack Development, with an interest in DevOps and DevSecOps.
 
-## 💻 Stack
-- C → data structures and logic
+I'm continuously improving my programming skills, building projects and exploring software engineering practices.
 
-## 📊 Currently learning
-- SQL (databases)
-- Python → scripting and problem solving
+## 💻 Technologies & Tools
+
+- **Languages:** Java, JavaScript
+- **Web:** HTML, CSS
+- **Database:** SQL
+- **Environment:** Linux, Git
+
+## 📚 Currently Learning
+
+- **Python:** Scripting and problem-solving
+- **Computer Networking:** Network fundamentals and protocols
