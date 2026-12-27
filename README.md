@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=jguidev" alt="Visitas ao perfil">
 </p>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jguidev)](https://github.com/jguidev/github-readme-activity-graph)
+[![graphs](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jguidev&theme=high-contrast)](https://github.com/jguidev/github-readme-activity-graph)
 
 ### `$ whoami`
 ```java
